@@ -1,0 +1,149 @@
+============================================================
+MOODLE ECAMPUS DATA EXPORT
+Generated: 2025-12-05 15:11:06
+User: dwayne.aitken
+User ID: 4604
+Site: https://ecampus.npcj.edu.jm
+============================================================
+
+ENROLLED COURSES
+----------------------------------------
+1. JCF Qualifying, Driving and Maintenance Course 
+   Short name: new_driving_course
+   ID: 101
+   URL: https://ecampus.npcj.edu.jm/course/view.php?id=101
+
+2. Microsoft PowerPoint Basics
+   Short name: Microsoft PowerPoint Basics
+   ID: 152
+   URL: https://ecampus.npcj.edu.jm/course/view.php?id=152
+
+3. Sample Course
+   Short name: sample
+   ID: 86
+   URL: https://ecampus.npcj.edu.jm/course/view.php?id=86
+
+
+COURSE CONTENT DETAILS
+----------------------------------------
+
+==================================================
+COURSE: JCF Qualifying, Driving and Maintenance Course
+==================================================
+
+Sections:
+  - Go to section General
+  - Go to section Cluster 1
+  - Go to section Cluster 2
+  - Go to section Cluster  3
+  - Go to section Cluster 4
+  - Go to section Cluster 5
+  - Go to section Cluster 6
+  - Go to section OTHER CONTENT
+  - Go to section Course Evaluation
+
+Activities:
+  [FORUM       ] Announcements
+                    URL: https://ecampus.npcj.edu.jm/mod/forum/view.php?id=2066
+  [FORUM       ] Discussion Fourm
+                    URL: https://ecampus.npcj.edu.jm/mod/forum/view.php?id=2069
+  [PAGE        ] Welcome and Instructions
+                    URL: https://ecampus.npcj.edu.jm/mod/page/view.php?id=2177
+  [PAGE        ] Course Rationale
+                    URL: https://ecampus.npcj.edu.jm/mod/page/view.php?id=2178
+  [PAGE        ] Course Aims and Objectives
+                    URL: https://ecampus.npcj.edu.jm/mod/page/view.php?id=2179
+  [PAGE        ] Ten Commandments of Motoring
+                    URL: https://ecampus.npcj.edu.jm/mod/page/view.php?id=2180
+  [FOLDER      ] Resources
+                    URL: https://ecampus.npcj.edu.jm/mod/folder/view.php?id=2067
+
+==================================================
+COURSE: Microsoft PowerPoint Basics
+==================================================
+
+Activities:
+  [ASSIGNMENT  ] Exam
+                    URL: https://ecampus.npcj.edu.jm/mod/assign/view.php?id=3443
+  [FORUM       ] Announcements
+                    URL: https://ecampus.npcj.edu.jm/mod/forum/view.php?id=3344
+  [RESOURCE    ] Exam
+                    URL: https://ecampus.npcj.edu.jm/mod/resource/view.php?id=3396
+  [RESOURCE    ] Transition Video
+                    URL: https://ecampus.npcj.edu.jm/mod/resource/view.php?id=3433
+  [RESOURCE    ] Animations Video
+                    URL: https://ecampus.npcj.edu.jm/mod/resource/view.php?id=3435
+  [RESOURCE    ] Hyperlink Video
+                    URL: https://ecampus.npcj.edu.jm/mod/resource/view.php?id=3434
+  [PAGE        ] Lesson Two
+                    URL: https://ecampus.npcj.edu.jm/mod/page/view.php?id=3374
+
+==================================================
+COURSE: Sample Course
+==================================================
+
+Activities:
+  [ASSIGNMENT  ] Assignment 1
+                    URL: https://ecampus.npcj.edu.jm/mod/assign/view.php?id=3184
+  [ASSIGNMENT  ] Omar Nish Test
+                    URL: https://ecampus.npcj.edu.jm/mod/assign/view.php?id=3188
+  [ASSIGNMENT  ] Assignment 1: List Fields
+                    URL: https://ecampus.npcj.edu.jm/mod/assign/view.php?id=3186
+  [ASSIGNMENT  ] Assignment one
+                    URL: https://ecampus.npcj.edu.jm/mod/assign/view.php?id=3185
+  [ASSIGNMENT  ] Assignment 6
+                    URL: https://ecampus.npcj.edu.jm/mod/assign/view.php?id=3189
+  [ASSIGNMENT  ] Assignment 1
+                    URL: https://ecampus.npcj.edu.jm/mod/assign/view.php?id=3187
+  [ASSIGNMENT  ] Microsoft Word for Beginner's
+                    URL: https://ecampus.npcj.edu.jm/mod/assign/view.php?id=3333
+  [QUIZ        ] Final Exam
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=1454
+  [QUIZ        ] Final Exam (RESIT)
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=2755
+  [QUIZ        ] RESIT 2
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=2845
+  [QUIZ        ] Sample Exam (No Safe Exam Browser)
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=1458
+  [QUIZ        ] Final Re-sit: May 31, 2023
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=5700
+  [QUIZ        ] Sample Exam 2
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=1461
+  [QUIZ        ] Test 1
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=3200
+  [QUIZ        ] Nish Quiz
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=3198
+  [QUIZ        ] Zoom Features
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=3381
+  [QUIZ        ] Quiz
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=3203
+  [QUIZ        ] test One
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=3202
+  [QUIZ        ] End of Module One
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=3201
+  [QUIZ        ] MCQ end of module
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=3204
+  [QUIZ        ] Information Technology MCQ
+                    URL: https://ecampus.npcj.edu.jm/mod/quiz/view.php?id=3199
+  [FORUM       ] Announcements
+                    URL: https://ecampus.npcj.edu.jm/mod/forum/view.php?id=1453
+  [RESOURCE    ] HPDT - Use with Sample Exam 2
+                    URL: https://ecampus.npcj.edu.jm/mod/resource/view.php?id=1462
+  [RESOURCE    ] Presentation
+                    URL: https://ecampus.npcj.edu.jm/mod/resource/view.php?id=3336
+  [PAGE        ] Exam session rules
+                    URL: https://ecampus.npcj.edu.jm/mod/page/view.php?id=1455
+  [LINK        ] SafeExam Browser
+                    URL: https://ecampus.npcj.edu.jm/mod/url/view.php?id=1457
+  [LINK        ] Class article
+                    URL: https://ecampus.npcj.edu.jm/mod/url/view.php?id=3205
+  [LINK        ] Article
+                    URL: https://ecampus.npcj.edu.jm/mod/url/view.php?id=3207
+  [LINK        ] Sample online Information Technology Quiz
+                    URL: https://ecampus.npcj.edu.jm/mod/url/view.php?id=3206
+  [FOLDER      ] ZOOM Video Conferencing Application
+                    URL: https://ecampus.npcj.edu.jm/mod/folder/view.php?id=3373
+
+============================================================
+END OF REPORT
+============================================================

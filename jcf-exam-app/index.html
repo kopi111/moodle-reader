@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JCF Driving Course - Study & Exam Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">JCF</div>
+                <div class="logo-text">
+                    <span class="logo-title">Driving Course</span>
+                    <span class="logo-subtitle">Study & Exam Portal</span>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#" onclick="showHome()" class="nav-link active">Home</a>
+                <a href="#" onclick="showProgress()" class="nav-link">My Progress</a>
+                <a href="#" onclick="showAbout()" class="nav-link">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Section -->
+        <section id="home-section" class="section active">
+            <div class="hero">
+                <h1>Welcome to JCF Driving Course</h1>
+                <p>Master the Jamaica Constabulary Force Qualifying, Driving and Maintenance Course</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Clusters</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">18</span>
+                        <span class="stat-label">Exams</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">360</span>
+                        <span class="stat-label">Questions</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="clusters-grid">
+                <!-- Cluster 1 -->
+                <div class="cluster-card" data-cluster="1">
+                    <div class="cluster-header">
+                        <span class="cluster-number">01</span>
+                        <div class="cluster-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="cluster-title">Traffic Rules & Road Awareness</h3>
+                    <p class="cluster-desc">Traffic control systems, road features, risk factors, and driving principles</p>
+                    <div class="cluster-tests">
+                        <span class="test-count">3 Tests Available</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-1" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showClusterTests(1)">Start Learning</button>
+                </div>
+
+                <!-- Cluster 2 -->
+                <div class="cluster-card" data-cluster="2">
+                    <div class="cluster-header">
+                        <span class="cluster-number">02</span>
+                        <div class="cluster-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="cluster-title">Vehicle Behavior & Road Users</h3>
+                    <p class="cluster-desc">Vehicle driving behavior, cooperation with road users, stress management</p>
+                    <div class="cluster-tests">
+                        <span class="test-count">3 Tests Available</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-2" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showClusterTests(2)">Start Learning</button>
+                </div>
+
+                <!-- Cluster 3 -->
+                <div class="cluster-card" data-cluster="3">
+                    <div class="cluster-header">
+                        <span class="cluster-number">03</span>
+                        <div class="cluster-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="cluster-title">Safety & Emergency Procedures</h3>
+                    <p class="cluster-desc">Fatigue management, accident procedures, safety standards</p>
+                    <div class="cluster-tests">
+                        <span class="test-count">3 Tests Available</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-3" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showClusterTests(3)">Start Learning</button>
+                </div>
+
+                <!-- Cluster 4 -->
+                <div class="cluster-card" data-cluster="4">
+                    <div class="cluster-header">
+                        <span class="cluster-number">04</span>
+                        <div class="cluster-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0110 0v4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="cluster-title">Vehicle Inspection & Preparation</h3>
+                    <p class="cluster-desc">Vehicle inspection, environmental driving, pre-driving activities</p>
+                    <div class="cluster-tests">
+                        <span class="test-count">3 Tests Available</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-4" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showClusterTests(4)">Start Learning</button>
+                </div>
+
+                <!-- Cluster 5 -->
+                <div class="cluster-card" data-cluster="5">
+                    <div class="cluster-header">
+                        <span class="cluster-number">05</span>
+                        <div class="cluster-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="cluster-title">Driving Skills & Maneuvers</h3>
+                    <p class="cluster-desc">Night driving, overtaking, defensive driving, parking exercises</p>
+                    <div class="cluster-tests">
+                        <span class="test-count">3 Tests Available</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-5" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showClusterTests(5)">Start Learning</button>
+                </div>
+
+                <!-- Cluster 6 -->
+                <div class="cluster-card" data-cluster="6">
+                    <div class="cluster-header">
+                        <span class="cluster-number">06</span>
+                        <div class="cluster-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="1" y="3" width="15" height="13"/>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                                <circle cx="5.5" cy="18.5" r="2.5"/>
+                                <circle cx="18.5" cy="18.5" r="2.5"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="cluster-title">Commercial & Public Transport</h3>
+                    <p class="cluster-desc">Public transport operation, commercial vehicles, customer service</p>
+                    <div class="cluster-tests">
+                        <span class="test-count">3 Tests Available</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-6" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showClusterTests(6)">Start Learning</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Test Selection Section -->
+        <section id="test-selection" class="section">
+            <div class="section-header">
+                <button class="btn-back" onclick="showHome()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    Back to Clusters
+                </button>
+                <h2 id="cluster-title">Cluster Tests</h2>
+            </div>
+
+            <div class="tests-container" id="tests-container">
+                <!-- Tests will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Exam Section -->
+        <section id="exam-section" class="section">
+            <div class="exam-header">
+                <div class="exam-info">
+                    <h2 id="exam-title">Exam Title</h2>
+                    <div class="exam-meta">
+                        <span id="question-counter">Question 1 of 20</span>
+                        <span class="timer" id="timer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            <span id="time-display">20:00</span>
+                        </span>
+                    </div>
+                </div>
+                <div class="exam-progress">
+                    <div class="exam-progress-bar">
+                        <div class="exam-progress-fill" id="exam-progress"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <div class="question-card">
+                    <p class="question-text" id="question-text">Loading question...</p>
+                    <div class="options-container" id="options-container">
+                        <!-- Options will be loaded here -->
+                    </div>
+                </div>
+
+                <div class="question-nav">
+                    <button class="btn btn-secondary" id="prev-btn" onclick="prevQuestion()" disabled>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7"/>
+                        </svg>
+                        Previous
+                    </button>
+                    <div class="question-dots" id="question-dots">
+                        <!-- Dots will be generated here -->
+                    </div>
+                    <button class="btn btn-primary" id="next-btn" onclick="nextQuestion()">
+                        Next
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="results-section" class="section">
+            <div class="results-card">
+                <div class="results-icon" id="results-icon">
+                    <!-- Icon will be set based on score -->
+                </div>
+                <h2 class="results-title" id="results-title">Exam Complete!</h2>
+                <p class="results-message" id="results-message">You have completed the exam.</p>
+
+                <div class="score-display">
+                    <div class="score-circle">
+                        <svg viewBox="0 0 36 36" class="score-svg">
+                            <path class="score-bg" d="M18 2.0845
+                                a 15.9155 15.9155 0 0 1 0 31.831
+                                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            <path class="score-fill" id="score-path" stroke-dasharray="0, 100" d="M18 2.0845
+                                a 15.9155 15.9155 0 0 1 0 31.831
+                                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                        </svg>
+                        <div class="score-text">
+                            <span class="score-percent" id="score-percent">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="results-stats">
+                    <div class="result-stat">
+                        <span class="result-stat-value correct" id="correct-count">0</span>
+                        <span class="result-stat-label">Correct</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-stat-value incorrect" id="incorrect-count">0</span>
+                        <span class="result-stat-label">Incorrect</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-stat-value time" id="time-taken">0:00</span>
+                        <span class="result-stat-label">Time Taken</span>
+                    </div>
+                </div>
+
+                <div class="results-actions">
+                    <button class="btn btn-secondary" onclick="reviewAnswers()">Review Answers</button>
+                    <button class="btn btn-primary" onclick="retakeExam()">Retake Exam</button>
+                    <button class="btn btn-outline" onclick="showHome()">Back to Home</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Review Section -->
+        <section id="review-section" class="section">
+            <div class="section-header">
+                <button class="btn-back" onclick="showResults()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                    Back to Results
+                </button>
+                <h2>Answer Review</h2>
+            </div>
+            <div class="review-container" id="review-container">
+                <!-- Review items will be loaded here -->
+            </div>
+        </section>
+
+        <!-- Progress Section -->
+        <section id="progress-section" class="section">
+            <div class="section-header">
+                <h2>My Progress</h2>
+            </div>
+            <div class="progress-overview">
+                <div class="progress-card total">
+                    <h3>Overall Progress</h3>
+                    <div class="big-progress">
+                        <div class="big-progress-circle">
+                            <svg viewBox="0 0 36 36">
+                                <path class="progress-bg" d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <path class="progress-fill-path" id="overall-progress-path" stroke-dasharray="0, 100" d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            </svg>
+                            <span id="overall-percent">0%</span>
+                        </div>
+                    </div>
+                    <p id="tests-completed">0 of 18 tests completed</p>
+                </div>
+                <div class="progress-details" id="progress-details">
+                    <!-- Progress details will be loaded here -->
+                </div>
+            </div>
+            <div class="progress-actions">
+                <button class="btn btn-danger" onclick="resetProgress()">Reset All Progress</button>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about-section" class="section">
+            <div class="about-card">
+                <h2>About This App</h2>
+                <p>This study application is designed to help you prepare for the <strong>JCF Qualifying, Driving and Maintenance Course</strong> examinations.</p>
+
+                <h3>Features:</h3>
+                <ul>
+                    <li>6 Clusters covering all course material</li>
+                    <li>3 tests per cluster (18 total exams)</li>
+                    <li>20 multiple choice questions per test</li>
+                    <li>Instant feedback and scoring</li>
+                    <li>Progress tracking</li>
+                    <li>Answer review functionality</li>
+                </ul>
+
+                <h3>Tips for Success:</h3>
+                <ul>
+                    <li>Complete all clusters in order for best understanding</li>
+                    <li>Review incorrect answers to learn from mistakes</li>
+                    <li>Aim for at least 80% on each test before moving on</li>
+                    <li>Retake tests to improve your scores</li>
+                </ul>
+
+                <div class="about-footer">
+                    <p>NPCJ eCampus Study Tool</p>
+                    <p>Jamaica Constabulary Force</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>JCF Driving Course Study Portal - NPCJ eCampus</p>
+    </footer>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
